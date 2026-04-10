@@ -1,0 +1,23 @@
+body{
+    background-color: azure;
+}
+.title{
+    margin: auto;
+    text-align: center;
+    background-color: rgb(144, 200, 249);
+    height: 200px;
+    width: 700px;
+    border-radius: 30px;
+    box-shadow: 0px 0px  20px;
+    font-style: italic;
+    strong{
+        font-size: 250%;
+        color: rgb(69, 49, 49);
+    }
+    h1{
+        color:rgb(199, 67, 5);
+        
+    }
+ 
+
+}

@@ -1,10 +1,13 @@
 body{
-    background-color: azure;
+    
+    background-image: url(image/orange-background.webp);
+    background-size: 100%;
 }
+
 .title{
     margin: auto;
     text-align: center;
-    background-color: rgb(144, 200, 249);
+    background-color: rgb(220, 138, 50);
     height: 200px;
     width: 700px;
     border-radius: 30px;
@@ -15,9 +18,86 @@ body{
         color: rgb(69, 49, 49);
     }
     h1{
-        color:rgb(199, 67, 5);
+        color:rgb(250, 237, 231);
         
     }
+   
  
+
+}
+ img {
+     margin-left: 800px;
+     position: relative;
+     top:-387px;
+
+ }
+.button1{
+    margin:  130px auto;
+    text-align: center;
+    display: flex;
+    background-color: rgb(240, 197, 57);
+    font-size: 70px;
+    border-radius: 30px;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 0px 10px ;
+    
+    
+   
+    
+
+}
+.button1:hover{
+    background-color: rgb(3, 233, 10);
+    box-shadow: 0px 0px 50px ;
+}
+.gn{
+    background-color: rgb(214, 175, 32);
+    width: 400px;
+    height: 400px;
+    text-align: center; 
+    border-radius: 25px;
+    position: relative;
+    top: 70px;
+    left: 190px;
+    h1{
+        background-color: rgb(215, 123, 31);
+        border-radius: 25px; 
+        width: 250px;
+        text-align: center;
+       position: relative;
+       left: 75px;
+    }
+    input{
+        position: relative;
+            top: 40px;
+            border-radius: 10px;
+            background-color:rgb(186, 62, 5) ;
+            color:aliceblue;
+            box-shadow: 0px 0px 20px;
+            font-size: 20px;
+    }
+    button{
+        position: relative;
+            top: 40px;
+           background-color: rgb(186, 62, 5); 
+           color: aliceblue;
+           border-radius: 10px;
+        box-shadow: 0px 0px 20px;
+        font-size: 20px;
+
+    }
+    p{
+        position: relative;
+        top:70px;
+        font-size: xx-large;
+
+    }
+    
+
+}
+button:hover{
+    background-color: rgb(21, 247, 40);
+    box-shadow: 0px 0px 60px;
 
 }
